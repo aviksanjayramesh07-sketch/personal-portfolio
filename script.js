@@ -1,0 +1,1 @@
+$(function(){try{if(localStorage.getItem('theme')==='dark')$('body').addClass('dark')}catch(e){} $('#theme').on('click',function(){$('body').toggleClass('dark');try{localStorage.setItem('theme',$('body').hasClass('dark')?'dark':'light')}catch(e){}});$('.print').on('click',function(){window.print()});});
